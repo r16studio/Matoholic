@@ -1,2 +1,39 @@
 # Matoholic
-Това е специална игра по математика базирана на направи си сам въпроси и нека друг ги реши. / This is a special math game based on creating your own problems for someone else to solve.
+BG: Това е специална игра по математика базирана на направи си сам въпроси и нека друг ги реши. 
+EN: This is a special math game based on creating your own problems for someone else to solve.
+
+--------------------------------------------------------------------------------------
+
+BG: Приложението предлага създаване на задачи по всякаква тема  но е препоръчително за математика или подобни науки има възможност слагане на снимка или текст както за самата задача така за отговора и за формулите има и опция за айдио при начало и подсказка като жокер има и 50 на 50 .
+
+EN: The app allows for the creation of tasks on any topic, though it is particularly well-suited for mathematics and similar subjects. You can include images or text for the problem itself, the answer, and any formulas. There is also an audio option for the introduction, as well as a hint feature—including a "50/50" option.
+
+# Tutorial
+BG: За да пробвате разархивирайте всичко и построете всичко е една папка
+
+така трябва да изглеждат файловете в папката която сте направили:
+ - D3D12
+ - MonoBleedingEdge
+ - Матохолик_Data
+ - dstorage.dll
+ - dstoragecore.dll
+ - UnityCrashHandler64
+ - UnityPlayer.dll
+ - Матохолик.exe
+----------------------------------------------------------------------------------
+EN: To try it out, extract everything and place all the files into a single folder.
+
+This is how the files should look inside the folder you have created:
+ - D3D12
+ - MonoBleedingEdge
+ - Матохолик_Data
+ - dstorage.dll
+ - dstoragecore.dll
+ - UnityCrashHandler64
+ - UnityPlayer.dll
+ - Матохолик.exe
+
+# From The Dev
+BG: Това приложение е просто идея за образователна идея която може да се използва от Учители свързани с дадения предмет.
+
+EN: This application is simply an educational concept that can be used by teachers of the relevant subject.
