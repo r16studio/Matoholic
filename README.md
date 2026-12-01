@@ -9,7 +9,7 @@ BG: Приложението предлага създаване на задач
 EN: The app allows for the creation of tasks on any topic, though it is particularly well-suited for mathematics and similar subjects. You can include images or text for the problem itself, the answer, and any formulas. There is also an audio option for the introduction, as well as a hint feature—including a "50/50" option.
 
 # Tutorial
-BG: За да пробвате разархивирайте всичко и построете всичко е една папка
+BG: За да пробвате разархивирайте всичко и построете всичко е една папка или го изтеглете от менюто за релист.
 
 така трябва да изглеждат файловете в папката която сте направили:
  - D3D12
@@ -21,7 +21,7 @@ BG: За да пробвате разархивирайте всичко и по
  - UnityPlayer.dll
  - Матохолик.exe
 ----------------------------------------------------------------------------------
-EN: To try it out, extract everything and place all the files into a single folder.
+EN: To try it out, extract everything and place all the files into a single folder or Download it from the release tab.
 
 This is how the files should look inside the folder you have created:
  - D3D12
