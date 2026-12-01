@@ -37,3 +37,17 @@ This is how the files should look inside the folder you have created:
 BG: Това приложение е просто идея за образователна идея която може да се използва от Учители свързани с дадения предмет.
 
 EN: This application is simply an educational concept that can be used by teachers of the relevant subject.
+
+
+# Images
+
+<img width="1360" height="768" alt="image" src="https://github.com/user-attachments/assets/0962b9db-208c-4d7c-b2c4-fd34b5d16dfa" />
+
+<img width="1360" height="768" alt="image" src="https://github.com/user-attachments/assets/e0564a30-2ac1-4b77-9273-a2f6843306b8" />
+
+<img width="1360" height="768" alt="image" src="https://github.com/user-attachments/assets/92b9acec-6e91-4bc6-8076-43f6930d5774" />
+
+<img width="1360" height="768" alt="image" src="https://github.com/user-attachments/assets/6ce7c706-d340-4ebb-ac81-b9ebbdb1b481" />
+
+
+
